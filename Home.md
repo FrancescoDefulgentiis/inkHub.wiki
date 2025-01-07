@@ -8,7 +8,7 @@ InkHub combines the simplicity of e-ink displays with the versatility of a Raspb
 
 ## Wiki Index
 
-1. [[Installation Guide](https://github.com/FrancescoDefulgentiis/inkHub/wiki/Installation-Guide)](https://github.com/FrancescoDefulgentiis/inkHub/wiki/Installation%E2%80%90Guide)
+1. [[Installation Guide](https://github.com/FrancescoDefulgentiis/inkHub/wiki/Installation%E2%80%90Guide)](https://github.com/FrancescoDefulgentiis/inkHub/wiki/Installation%E2%80%90Guide)
 2. [[How to Add Your Custom Modes](https://github.com/FrancescoDefulgentiis/inkHub/wiki/Adding-Custom-Modes)](https://github.com/FrancescoDefulgentiis/inkHub/wiki/Adding-Custom-Modes)
 3. [[Troubleshooting and FAQ](https://github.com/FrancescoDefulgentiis/inkHub/wiki/Troubleshooting-and-FAQ)](https://github.com/FrancescoDefulgentiis/inkHub/wiki/Troubleshooting-and-FAQ)
 
