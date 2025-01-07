@@ -14,4 +14,4 @@ InkHub combines the simplicity of e-ink displays with the versatility of a Raspb
 
 ---
 
-Need more help? Check out the [[Troubleshooting and FAQ](https://github.com/your-username/Inkhub/wiki/Troubleshooting-and-FAQ)](https://github.com/your-username/Inkhub/wiki/Troubleshooting-and-FAQ) page or join the community discussion on GitHub!
+Need more help? Check out the [[Troubleshooting and FAQ](https://github.com/FrancescoDefulgentiis/inkHub/wiki/Troubleshooting-and-FAQ)](https://github.com/FrancescoDefulgentiis/inkHub/wiki/Troubleshooting-and-FAQ) page or join the community discussion on GitHub!
