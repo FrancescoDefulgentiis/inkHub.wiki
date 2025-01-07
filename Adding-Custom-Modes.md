@@ -1,0 +1,1 @@
+here will be the process to add new custom modes
