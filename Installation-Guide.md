@@ -156,7 +156,7 @@ python run.py --config /etc/inkhub/config.json
 
 ---
 
-## 8. Next steps
+## 6. Next steps
 
 - Explore the [inkhub-modules](https://github.com/FrancescoDefulgentiis/inkhub-modules) repository for ready‑made modules you can drop into `src/modules/`.
 - Learn how to build your own screen in [How to Add Your Custom Modes](https://github.com/FrancescoDefulgentiis/inkHub/wiki/Adding-Custom-Modes).
