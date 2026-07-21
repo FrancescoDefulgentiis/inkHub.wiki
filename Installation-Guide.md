@@ -53,6 +53,7 @@ Once SPI is on and you're logged into the Pi:
 ```bash
 git clone https://github.com/FrancescoDefulgentiis/inkHub.git
 cd inkHub
+sudo apt install liblgpio-dev
 
 # 1. Create and activate a virtual environment
 python -m venv .venv
